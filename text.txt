@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonsai Burgas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f4f6f5;
+    color: #222;
+}
+
+header {
+    background: url('https://images.unsplash.com/photo-1598899134739-24c46f58b8c0') center/cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #2f5d3a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.prices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+}
+
+.call { background: #2f5d3a; }
+.viber { background: purple; }
+.whatsapp { background: #25D366; }
+
+footer {
+    background: #1f3d27;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bonsai Burgas</h1>
+    <p>Уникални ръчно оформени бонсай дървета</p>
+    <a href="#contact" class="btn">Свържи се с мен</a>
+</header>
+
+<section>
+    <h2>Галерия</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1601758064223-5f3a3bcd7b4b">
+        <img src="https://images.unsplash.com/photo-1597301956605-1c8c1c6d4c52">
+        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb">
+    </div>
+</section>
+
+<section>
+    <h2>Цени</h2>
+    <div class="prices">
+        <div class="card">
+            <h3>Малки бонсай</h3>
+            <p>от 30 лв</p>
+        </div>
+        <div class="card">
+            <h3>Средни бонсай</h3>
+            <p>от 60 лв</p>
+        </div>
+        <div class="card">
+            <h3>Големи бонсай</h3>
+            <p>от 120 лв</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Контакти</h2>
+    <div class="contact">
+        <a href="tel:08XXXXXXXX" class="call">Обади се</a>
+        <a href="viber://chat?number=359XXXXXXXXX" class="viber">Viber</a>
+        <a href="https://wa.me/359XXXXXXXXX" class="whatsapp">WhatsApp</a>
+        <p>Бургас</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Bonsai Burgas</p>
+</footer>
+
+</body>
+</html>
